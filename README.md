@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, me chamo Luan Lopes 👋
 
-<!--
-**Luan-TROTIX/Luan-TROTIX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou formado em Análise e Desenvolvimento de Sistemas e estou em busca da minha primeira oportunidade na área de tecnologia.
 
-Here are some ideas to get you started:
+Tenho interesse em desenvolvimento web, banco de dados, suporte em TI e criação de soluções digitais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias e conhecimentos
+
+- HTML
+- CSS
+- JavaScript
+- SQL
+- MySQL
+- Git e GitHub
+- Desenvolvimento Web
+- Banco de Dados
+- Suporte Técnico
+- Manutenção de Computadores
+
+## 📌 Objetivo profissional
+
+Busco uma oportunidade como Desenvolvedor Júnior, Analista de Sistemas Júnior, Suporte em TI, QA/Testes ou áreas relacionadas à tecnologia.
+
+Meu objetivo é aplicar meus conhecimentos em projetos reais, continuar evoluindo profissionalmente e contribuir com soluções tecnológicas eficientes.
+
+## 📫 Contato (Whatsapp): (31) 999242783
+
+- LinkedIn: https://www.linkedin.com/in/luan-lopes-campolina-221244315/
