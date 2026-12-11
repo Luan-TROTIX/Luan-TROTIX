@@ -1,0 +1,30 @@
+Base e segurança
+`config.php`
+`conexao.php`
+`csrf.php`
+`auth.php`
+`helpers.php`
+`layout.php`
+Páginas públicas
+`index.php`
+`sobre.php`
+`produto.php`
+`login.php`
+`cadastro.php`
+`esqueci_senha.php`
+Processamentos
+`processa_login.php`
+`processa_cadastro.php`
+`processa_editar_perfil.php`
+`processa_redefinicao.php`
+`processa_curso.php`
+`matricular.php`
+`logout.php`
+Áreas privadas
+`area_aluno.php`
+`editar_perfil.php`
+`admin.php`
+`editar_curso.php`
+`excluir_curso.php`
+Banco
+`banco.sql`
